@@ -3,5 +3,6 @@ My very first and simple website.
 
 - my favorite game and hobby
 - link to my GitHub
+-picture of Henry of Skalitz
 
-I am studying in Czechia and i have cat. 
+If you want to buy my work. I am taking 500USD per minute :D
