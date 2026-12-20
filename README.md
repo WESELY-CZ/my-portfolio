@@ -1,10 +1,16 @@
 # my-portfolio
-My very first and simple website.
 
+My first simple website made for Hack Club.
+
+## What's on the page
 - my favorite game and hobby
 - link to my GitHub
 - picture of Henry of Skalitz
-- beautiful light green background
-- very profi made
+- light green background
+- very profi made (trust me)
 
-If you want to buy my work. I am taking 500USD per minute :D
+## How to run it
+Open `index.html` in your browser.
+
+## Pricing
+Want to buy me? 500 USD per minute.
